@@ -1,7 +1,7 @@
-# Haii I'm Evelien
+# haii I'm evelien
 
-I'm a 23 year old software developer and I make some cool software :3
+i'm a 24 year old computer wizard.
 
-Visit my website to read about things I do https://sipacid.com
+visit my website to read about things I do https://sipacid.com
 
 [![evelien](https://sipacid.com/buttons/evelien.gif)](https://sipacid.com)
